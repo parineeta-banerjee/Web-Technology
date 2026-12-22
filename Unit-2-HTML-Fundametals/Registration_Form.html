@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIH Registration Form</title>
+</head>
+<body>
+    <div align="center">
+        <h1>Smart India Hackathon (SIH)</h1>
+        <h2>Event Registration Form</h2>
+        <p><em>Register now and be a part of India's biggest tech event</em></p>
+    </div>
+
+    <hr>
+
+    <h2>Event Details</h2>
+    <ul>
+        <li>Date: 15 January 2027</li>
+        <li>Duration: 36 hours</li>
+        <li>Team size: 2 to 6 members</li>
+        <li>Mode: Offline</li>
+    </ul>
+
+    <p><strong>Note: Fields marked with * are required.</strong></p>
+
+    <hr>
+
+    <form action="#">
+
+        <h2>Personal Information</h2>
+
+        <p>
+            <label for="fullname">Full Name *</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        </p>
+
+        <p>
+            <label for="email">Email *</label><br>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        </p>
+
+        <p>
+            <label for="phone">Contact Number *</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth</label><br>
+            <input type="date" id="dob" name="dob">
+        </p>
+
+        <p>
+            <label for="age">Age</label><br>
+            <input type="number" id="age" name="age" min="15" max="60">
+        </p>
+
+        <p>
+            Gender:<br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </p>
+
+        <p>
+            <label for="photo">Profile Picture</label><br>
+            <input type="file" id="photo" name="photo">
+        </p>
+
+        <hr>
+
+        <h2>Team and Skills</h2>
+
+        <p>
+            <label for="college">College Name</label><br>
+            <input type="text" id="college" name="college" placeholder="Enter your college name">
+        </p>
+
+        <p>
+            <label for="track">Choose Your Track</label><br>
+            <select id="track" name="track">
+                <option>Software</option>
+                <option>Hardware</option>
+                <option>Student Innovation</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="experience">Experience Level (0 = Beginner, 10 = Expert)</label><br>
+            0 <input type="range" id="experience" name="experience" min="0" max="10" value="5"> 10
+        </p>
+
+        <p>
+            Interested Domains:<br>
+            <input type="checkbox" id="web" name="domain" value="web">
+            <label for="web">Web Development</label><br>
+            <input type="checkbox" id="ai" name="domain" value="ai">
+            <label for="ai">Artificial Intelligence</label><br>
+            <input type="checkbox" id="iot" name="domain" value="iot">
+            <label for="iot">Internet of Things</label><br>
+            <input type="checkbox" id="cyber" name="domain" value="cyber">
+            <label for="cyber">Cyber Security</label>
+        </p>
+
+        <p>
+            <label for="reason">Why do you want to join SIH?</label><br>
+            <textarea id="reason" name="reason" rows="4" cols="40" placeholder="Write a few lines about yourself"></textarea>
+        </p>
+
+        <hr>
+
+        <h2>Extras</h2>
+
+        <p>
+            <label for="tshirt">T-shirt Size</label><br>
+            <select id="tshirt" name="tshirt">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="color">Favourite Colour for Your Team T-shirt</label><br>
+            <input type="color" id="color" name="color">
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the rules and terms of the event *</label>
+        </p>
+
+        <p>
+            <button type="submit">Register Now</button>
+            <button type="reset">Clear Form</button>
+        </p>
+
+    </form>
+
+    <hr>
+
+    <p><em>Tip: Keep your college ID card ready for verification on the event day.</em></p>
+    <p>Questions? <a href="mailto:support@example.com">Contact the organisers</a></p>
+</body>
+</html>
